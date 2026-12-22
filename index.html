@@ -1,1 +1,110 @@
-<!doctype html><meta charset="utf-8"><title>Chemistry Exhibition</title><p>Uploading exhibition site…</p>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080c15">
+  <meta name="description" content="Explore the Mars Colony and Forensic Chemistry projects by Mr. Navneet Mishra at the 25 December Chemistry Exhibition.">
+  <title>Chemistry Exhibition · 25 December</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="fonts/SpaceGrotesk_700Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="content.js"></script>
+  <script defer src="viewer.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="sprites" aria-hidden="true">
+  <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 14h.4M12 14h.4M16 14h.4M8 17h.4M12 17h.4"/></symbol>
+  <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5ZM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M19.5 10c0 5.5-7.5 12-7.5 12S4.5 15.5 4.5 10a7.5 7.5 0 1 1 15 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+  <symbol id="fullscreen" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M4 15v5h5"/></symbol>
+  <symbol id="reduce" viewBox="0 0 24 24"><path d="M4 9h5V4m6 0v5h5m0 6h-5v5M4 15h5v5"/></symbol>
+  <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="reset" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 1.5 7M3 4v6h6"/></symbol>
+  <symbol id="rotate" viewBox="0 0 24 24"><path d="M8 17c-4-1-6-2.4-6-5.5C2 8.7 6.2 6 12 6s10 2.7 10 5.5-3.6 5-9 5.5m3-3-3 3 3 3"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="picture" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5-11 11"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 5C8 2 4 4 2 4v15c3-1 7-1 10 1 3-2 7-2 10-1V4c-3-1-7-1-10 1v15"/></symbol>
+  <symbol id="list" viewBox="0 0 24 24"><path d="M8 6h13m-13 6h13M8 18h13M3 6h.2M3 12h.2M3 18h.2"/></symbol>
+  <symbol id="route" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M7.5 6H18a3 3 0 0 1 0 6H6a3 3 0 0 0 0 6h10.5"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 6"/></symbol>
+  <symbol id="cap" viewBox="0 0 24 24"><path d="m1.5 8.5 10.5-5 10.5 5L12 14 1.5 8.5Zm4.3 2.6v6c3.8 3.2 8.8 3.2 12.4 0v-6M22 9v7"/></symbol>
+  <symbol id="eye" viewBox="0 0 24 24"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12Z"/><circle cx="12" cy="12" r="3.1"/></symbol>
+  <symbol id="pan" viewBox="0 0 24 24"><path d="M12 2v20m-4-4 4 4 4-4M8 6l4-4 4 4M2 12h20m-4-4 4 4-4 4M6 8l-4 4 4 4"/></symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M20.8 5c-2.8-2.7-6.8-1.6-8.8 1.6C10 3.4 6 2.3 3.2 5 .6 7.6 1.4 11.3 4 14l8 7 8-7c2.6-2.7 3.4-6.4.8-9Z"/></symbol>
+</svg>
+<div class="sky" aria-hidden="true"><canvas id="stars"></canvas></div>
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="#projects" aria-label="Chemistry Exhibition projects"><img src="mark.svg" alt=""><span>Chemistry Exhibition</span></a>
+    <span class="credit">Website by <b>Aryan</b></span>
+    <span class="today"><svg class="ic"><use href="#calendar"/></svg>25 December</span>
+    <button type="button" id="full" class="round" title="Enter fullscreen" aria-label="Enter fullscreen" hidden><svg class="ic"><use href="#fullscreen"/></svg></button>
+  </div>
+</header>
+<main id="home">
+  <div class="intro">
+    <h1 tabindex="-1">Choose a project</h1>
+    <p>Explore the chemistry behind two interactive 3D models.</p>
+  </div>
+  <div class="cards">
+    <a id="mars-card" class="card mars" href="#mars" aria-label="Explore Mars Colony in 3D, 8 stations">
+      <div class="illustration"><img src="assets/mars.webp" alt="Illustration of a Martian habitat with a greenhouse dome, solar panels and a rover" width="1536" height="1024" fetchpriority="high"></div>
+      <div class="card-copy">
+        <h2>Mars Colony</h2>
+        <p>Closed-Loop Habitat</p>
+        <div class="card-base"><span class="action"><svg class="ic"><use href="#cube"/></svg>Explore in 3D</span><span class="count"><svg class="ic"><use href="#pin"/></svg>8 stations</span></div>
+      </div>
+    </a>
+    <a id="forensic-card" class="card forensic" href="#forensic" aria-label="Explore Forensic Chemistry in 3D, 10 stations">
+      <div class="illustration"><img src="assets/forensic.webp" alt="Illustration of a magnifying glass over a fingerprint beside a yellow evidence marker" width="1536" height="1024" fetchpriority="high"></div>
+      <div class="card-copy">
+        <h2>Forensic Chemistry</h2>
+        <p>The Science Behind Solving a Crime</p>
+        <div class="card-base"><span class="action"><svg class="ic"><use href="#cube"/></svg>Explore in 3D</span><span class="count"><svg class="ic"><use href="#pin"/></svg>10 stations</span></div>
+      </div>
+    </a>
+  </div>
+  <div class="teacher">
+    <button class="byline" id="mentor"><span class="avatar"><img src="assets/navneet-mishra.webp" alt="Portrait of Mr. Navneet Mishra"></span><span><strong>Mr. Navneet Mishra</strong><small>Class teacher &amp; Chemistry project lead</small></span></button>
+    <button type="button" id="thanks"><svg class="ic"><use href="#heart"/></svg>A note of thanks</button>
+  </div>
+</main>
+<main id="exhibit" hidden>
+  <div class="expo-top">
+    <a class="soft projects" href="#projects"><svg class="ic"><use href="#grid"/></svg>Projects</a>
+    <div class="project-name"><h1 id="title" tabindex="-1"></h1><p id="subtitle"></p></div>
+    <div class="reference-btns">
+      <button class="soft" id="field"><svg class="ic"><use href="#book"/></svg>Colony guide</button>
+      <button class="soft" id="source"><svg class="ic"><use href="#picture"/></svg><span>Reference</span></button>
+    </div>
+  </div>
+  <div class="workbench">
+    <section class="viewport" aria-label="Interactive exhibition model">
+      <div id="scene" tabindex="0" role="group" aria-describedby="gesture" aria-label="3D model. Use arrow keys to move, plus and minus to zoom, and Home to reset.">
+        <img id="poster" alt="" draggable="false">
+        <canvas id="gl" aria-hidden="true"></canvas>
+        <div id="spots"></div>
+      </div>
+      <div class="controls">
+        <button id="zplus" title="Zoom in" aria-label="Zoom in"><svg class="ic"><use href="#plus"/></svg></button>
+        <button id="zminus" title="Zoom out" aria-label="Zoom out"><svg class="ic"><use href="#minus"/></svg></button>
+        <button id="resetView" title="Reset view" aria-label="Reset view"><svg class="ic"><use href="#reset"/></svg></button>
+        <button id="visibility" aria-label="Show stations" aria-pressed="true" title="Hide stations"><svg class="ic"><use href="#pin"/></svg></button>
+      </div>
+      <div class="model-bar"><span id="gesture"></span><button id="mode"><svg class="ic"><use href="#pan"/></svg><span>Pan</span></button></div>
+    </section>
+    <aside id="panel" aria-label="Station guide"></aside>
+  </div>
+  <div class="info-row"><span>Illustrative model only. Equipment operation is unverified.</span><button class="quiet" id="safety">Demonstration safety</button></div>
+</main>
+<dialog id="reader" aria-labelledby="readerTitle">
+  <div class="modal-head"><h2 id="readerTitle"></h2><button class="round" id="dismiss" aria-label="Close window"><svg class="ic"><use href="#close"/></svg></button></div>
+  <div id="reading"></div>
+</dialog>
+<noscript>Please enable JavaScript in your browser to explore the models.</noscript>
+</body>
+</html>
